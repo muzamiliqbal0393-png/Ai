@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>University of Narowal — AI Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+  <div class="stage-copy">
+    <span class="eyebrow">● Admissions Open — Fall 2026</span>
+    <h1>University of Narowal<br>AI Assistant</h1>
+    <p>A 24/7 digital admission counselor for students, parents, and visitors — answering questions on admissions, programs, scholarships, and campus facilities using the official Fall 2026 admissions information.</p>
+    <p class="note">Grounded in the official Fall 2026 admissions poster. For the latest updates on dates and policies, always confirm at www.uon.edu.pk.</p>
+  </div>
+</div>
+
+<button class="launcher" id="launcherBtn" aria-label="Open AI Assistant">
+  <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+  <span class="dot"></span>
+</button>
+
+<div class="panel" id="panel">
+  <div class="head">
+    <div class="head-row">
+      <div class="crest"><img src="logo.png" alt="University of Narowal" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div>
+      <div class="head-titles">
+        <h2>University of Narowal</h2>
+        <div class="status"><span class="live"></span> AI Assistant · Online</div>
+      </div>
+      <button class="head-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+      <button class="head-btn" id="closeBtn" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <svg class="arch" viewBox="0 0 400 22" preserveAspectRatio="none">
+      <path d="M0,0 C100,22 300,22 400,0 L400,22 L0,22 Z" fill="var(--card)"></path>
+      <path d="M0,0 C100,22 300,22 400,0" fill="none" stroke="var(--gold)" stroke-width="2"></path>
+    </svg>
+  </div>
+
+  <div class="messages" id="messages"></div>
+
+  <div class="disclaimer" id="disclaimer" style="display:none;"></div>
+
+  <div class="input-row">
+    <div class="input-wrap">
+      <textarea id="input" rows="1" placeholder="Ask about admissions, fees, hostels…"></textarea>
+      <button class="icon-btn mic" id="micBtn" title="Voice input" aria-label="Voice input">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"></path></svg>
+      </button>
+    </div>
+    <button class="send-btn" id="sendBtn" aria-label="Send">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--green-dark)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
